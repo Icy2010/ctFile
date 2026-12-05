@@ -10,8 +10,8 @@ import (
 
 const cToken = "你的密码"
 
-func TestTCTFilePublic(t *testing.T) {
-	var ctfile TCTFile
+func TestCTFilePublic(t *testing.T) {
+	var ctfile CTFile
 	//	err := ctfile.Login("email", "password")
 
 	err := ctfile.LoginFromToken(cToken)
@@ -65,8 +65,8 @@ func TestTCTFilePublic(t *testing.T) {
 	}
 }
 
-func TestTCTFilePrivate(t *testing.T) {
-	var ctfile TCTFile
+func TestCTFilePrivate(t *testing.T) {
+	var ctfile CTFile
 	err := ctfile.LoginFromToken(cToken)
 	if err == nil {
 
